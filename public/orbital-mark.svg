@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" role="img" aria-labelledby="title">
+  <title id="title">Orbital Bloom</title>
+  <g fill="none" stroke="#4cf4e8" stroke-linecap="square" stroke-width="1.8">
+    <path d="M4 16c5.6-10.5 18.4-10.5 24 0-5.6 10.5-18.4 10.5-24 0Z"/>
+    <path d="M16 4c10.5 5.6 10.5 18.4 0 24C5.5 22.4 5.5 9.6 16 4Z"/>
+    <circle cx="16" cy="16" r="2.7" fill="#4cf4e8"/>
+  </g>
+</svg>
